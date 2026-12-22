@@ -4,6 +4,8 @@ Phone photos carry the GPS position where they were taken (often your home), the
 
 **Use it online:** [hmsk.life/tools/image-compressor](https://hmsk.life/tools/image-compressor/) (runs in your browser, nothing is uploaded).
 
+[![Image Compressor + metadata remover: screenshot](https://hmsk.life/assets/images/tools/image-compressor.png)](https://hmsk.life/tools/image-compressor/)
+
 ## What it does
 
 - Reads EXIF, GPS, XMP, IPTC, JPEG comments, PNG text chunks and embedded preview images, and shows the GPS position (decimal and degrees/minutes/seconds, altitude, direction), camera, lens, serial number, owner, date and software **before** cleaning.
